@@ -50,8 +50,13 @@ input{
     border-radius: 8px;
     color: white;
     font-weight: bold;
+    cursor: pointer;
 
 }
+.addBtn:hover{
+    background-color: rgb(75, 75, 199);
+}
+
 .list li{
     margin: 6px 0; 
     text-decoration: none;
